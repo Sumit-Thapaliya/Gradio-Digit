@@ -69,6 +69,33 @@ The application can be tested by drawing digits on the sketchpad or uploading ha
 
 ## Internship Task
 
-**Week 3 – Draw-a-Digit Web App with Gradio**
+**Week 3 – Draw-a-Digit Web A# Draw-a-Digit Web App
+
+A Gradio web app that recognises handwritten digits (0–9). Users can draw a digit on a sketchpad or upload an image, and the app shows the top three predictions with their probabilities.
+
+The model is an SVM trained on a subset of MNIST: 10,000 images, with 8,000 used for training.
+
+## Features
+
+- Draw a digit on a sketchpad, or upload a photo of one
+- Top-3 predictions with probabilities
+- The digit is cropped and centred the way MNIST digits are before prediction
+- Clear messages for an empty canvas, a faint or unclear image, or a file that can't be read
+- The model is loaded once at startup, not on every prediction
+
+## Results
+
+| Measure | Result |
+|---|---|
+| MNIST test accuracy (2,000 held-out images) | 95.70% |
+| Real-world accuracy (20 hand-drawn digits) | [X]/20 = [Y]% |
+
+**Most-confused digit pairs (MNIST test set):** [digit A] → [digit B], [digit C] → [digit D]
+
+**Real-world errors:** [e.g. "a 4 predicted as 9"]
+
+The gap between MNIST and hand-drawn accuracy comes from differences in style, stroke thickness and position. MNIST digits are clean, centred and a fixed size. Hand-drawn digits vary more.
+
+## Project Structurepp with Gradio**
 
 Part of the SkillMe Machine Learning Internship.
