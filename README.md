@@ -1,0 +1,74 @@
+# Draw-a-Digit Web App
+
+**SkillMe Machine Learning Internship – Week 3**
+
+A simple web application built with Python and Gradio that predicts handwritten digits (0–9) using a machine learning model trained on the MNIST dataset.
+
+## Features
+
+- Draw a digit directly on the sketchpad.
+- Upload an image of a handwritten digit.
+- Display the top 3 prediction results.
+- Preprocess images into grayscale, 28×28 pixels, and normalized pixel values.
+- Handle empty canvas and invalid image inputs.
+
+## Technologies Used
+
+- Python
+- Gradio
+- Scikit-learn
+- NumPy
+- Pillow
+- Joblib
+- MNIST Dataset
+
+## Project Structure
+
+```text
+Gradio App/
+│
+├── app.py
+├── digit_model.joblib
+├── Gradio_App.ipynb
+├── requirements.txt
+└── README.md
+```
+
+## Installation and Setup
+
+1. Clone or download this project.
+2. Open the project folder in a terminal.
+3. Create and activate a virtual environment:
+
+```bash
+python -m venv venv
+venv\Scripts\activate
+```
+
+4. Install the required packages:
+
+```bash
+pip install -r requirements.txt
+```
+
+5. Run the application:
+
+```bash
+python app.py
+```
+
+6. Open the local URL displayed in the terminal.
+
+## Model
+
+The application uses an SVM classifier trained on a subset of the MNIST handwritten digit dataset. The trained model is saved as `digit_model.joblib` and loaded when the application starts.
+
+## Testing
+
+The application can be tested by drawing digits on the sketchpad or uploading handwritten digit images. Real-world accuracy is evaluated using 20 handwritten digit samples.
+
+## Internship Task
+
+**Week 3 – Draw-a-Digit Web App with Gradio**
+
+Part of the SkillMe Machine Learning Internship.
